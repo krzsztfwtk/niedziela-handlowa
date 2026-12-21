@@ -1,13 +1,13 @@
 # Czy dzisiaj jest niedziela handlowa? 🛍️
 
-**Niedziela handlowa**: `Tak`
+**Niedziela handlowa**: `Nie`
 
-**Dzisiaj**: `2026-12-20`
-`Niedziela`
+**Dzisiaj**: `2026-12-21`
+`Poniedziałek`
 
 ## Najbliższa niedziela handlowa
 
-**Data**: `Dzisiaj`
+**Data**: `Brak nadchodzących niedziel handlowych w tym roku`
 
 ## Lista niedziel handlowych w roku `2026`
 
