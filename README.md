@@ -2,8 +2,8 @@
 
 **Niedziela handlowa**: `Nie`
 
-**Dzisiaj**: `2026-12-28`
-`Poniedziałek`
+**Dzisiaj**: `2026-12-29`
+`Wtorek`
 
 ## Najbliższa niedziela handlowa
 
