@@ -2,23 +2,23 @@
 
 **Niedziela handlowa**: `Nie`
 
-**Dzisiaj**: `2026-12-31`
-`Czwartek`
+**Dzisiaj**: `2027-01-01`
+`Piątek`
 
 ## Najbliższa niedziela handlowa
 
-**Data**: `Brak nadchodzących niedziel handlowych w tym roku`
+**Data**: `31 Stycznia`
 
-## Lista niedziel handlowych w roku `2026`
+## Lista niedziel handlowych w roku `2027`
 
-- 25 Stycznia
-- 29 Marca
-- 26 Kwietnia
-- 28 Czerwca
-- 30 Sierpnia
-- 6 Grudnia
-- 13 Grudnia
-- 20 Grudnia
+- 31 Stycznia
+- 21 Marca
+- 25 Kwietnia
+- 27 Czerwca
+- 29 Sierpnia
+- 5 Grudnia
+- 12 Grudnia
+- 19 Grudnia
 
 ## Powyższa odpowiedź zakłada, że wciąż obowiązuje ustawa
 
