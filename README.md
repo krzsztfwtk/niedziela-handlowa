@@ -2,8 +2,8 @@
 
 **Niedziela handlowa**: `Nie`
 
-**Dzisiaj**: `2027-01-01`
-`Piątek`
+**Dzisiaj**: `2027-01-02`
+`Sobota`
 
 ## Najbliższa niedziela handlowa
 
